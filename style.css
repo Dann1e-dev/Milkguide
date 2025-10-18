@@ -1,0 +1,26 @@
+body {
+  min-height: 100vh;
+  height: 100vh;
+  margin: 0;
+  background-color: brown;
+  padding: 100px;
+}
+
+h1,
+h2 {
+  font-family: sans-serif;
+}
+
+h3 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+img {
+  text-align: center;
+}
+
+.govno {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
